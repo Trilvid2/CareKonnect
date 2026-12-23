@@ -1,0 +1,15 @@
+.login { padding-block: 24px 64px; }
+.login__head { margin-bottom: 24px; }
+.login__steps { display: grid; gap: 24px; align-items: start; }
+@media (min-width: 1024px) { .login__steps--all { grid-template-columns: repeat(3, 1fr); } }
+.login__card { max-width: 480px; width: 100%; margin-inline: auto; display: flex; flex-direction: column; gap: 16px; }
+.progress { display: flex; gap: 6px; }
+.progress i { flex: 1; height: 5px; border-radius: 9px; background: var(--tint); }
+.progress i.on { background: var(--cta-bg); }
+.login__phone { display: flex; gap: 8px; align-items: flex-end; }
+.login__cc { width: 132px; flex: none; }
+.role-option { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 2px solid var(--border); border-radius: 12px; background: var(--surface); padding: 16px; font-weight: 700; color: var(--heading); min-height: 64px; }
+.role-option[aria-checked='true'] { border-color: var(--cta-bg); }
+.role-option svg { margin-left: auto; color: var(--success); }
+.demo-note { font-size: 13px; border: 1px dashed var(--border); border-radius: 8px; padding: 8px 12px; }
+.coming { padding-block: 80px; text-align: center; display: flex; flex-direction: column; gap: 16px; align-items: center; }

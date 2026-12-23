@@ -1,0 +1,79 @@
+/* Design tokens. Names match the design system so design and code do not drift.
+   Light and Dark are the two themes; Clinical Blue is the palette. */
+:root {
+  /* Palette */
+  --palette-primary-navy: #174a72;
+  --palette-primary-blue: #4c91b8;
+  --palette-light-blue: #e5f2f8;
+  --palette-cream-white: #f7fafc;
+  --palette-deep-navy: #172b3a;
+  --palette-accent-teal: #1fb6c1;
+
+  /* Type */
+  --font-head: 'Montserrat', system-ui, sans-serif; /* headers, numbers, buttons */
+  --font-body: 'Syne', system-ui, sans-serif; /* paragraphs */
+
+  /* Space, shape */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+  --radius-input: 8px; --radius-card: 12px; --radius-pill: 999px;
+  --touch: 44px;
+
+  /* Status colours (same in both themes) */
+  --status-warning: #8f5400;
+  --status-danger: #b3261e;
+  --status-info: #1f5fbf;
+}
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-from: #f7fafc;
+  --bg-to: #e5f2f8;
+  --glow: rgba(76, 145, 184, 0.22);
+  --text: #172b3a;
+  --text-muted: #44586a;
+  --heading: #174a72;
+  --surface: rgba(255, 255, 255, 0.75);
+  --surface-solid: #ffffff;
+  --border: #c9dde9;
+  --tint: #e5f2f8;
+  --input-bg: #ffffff;
+  --input-border: #174a72;
+  --cta-bg: #174a72;
+  --cta-text: #ffffff;
+  --brand-text: #174a72;
+  --accent-text: #1d6fa8;
+  --eyebrow: #1b628f;
+  --success: #1e7f55;
+  --header-bg: #ffffff;
+  --focus: #1d6fa8;
+  --shadow: 0 8px 24px rgba(23, 43, 58, 0.14);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-from: #0b2537;
+  --bg-to: #124064;
+  --glow: rgba(76, 145, 184, 0.18);
+  --text: #f7fafc;
+  --text-muted: #d6e4ee;
+  --heading: #f7fafc;
+  --surface: rgba(255, 255, 255, 0.07);
+  --surface-solid: #0b2537;
+  --border: rgba(247, 250, 252, 0.22);
+  --tint: rgba(247, 250, 252, 0.12);
+  --input-bg: rgba(255, 255, 255, 0.08);
+  --input-border: #e5f2f8;
+  --cta-bg: #3dd9f5;
+  --cta-text: #0b2537;
+  --brand-text: #e5f2f8;
+  --accent-text: #3dd9f5;
+  --eyebrow: #3dd9f5;
+  --success: #7adbb0;
+  --header-bg: #081d2d;
+  --focus: #3dd9f5;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --status-warning: #f2b24d;
+  --status-danger: #ff8a80;
+}

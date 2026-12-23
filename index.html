@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="CareKonnect connects Nigerian families with verified home caregivers. See the full price first, pay safely, and follow every visit from anywhere." />
+    <meta name="theme-color" content="#174A72" />
+    <title>CareKonnect - verified home care in Nigeria</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Set the theme before first paint so there is no flash.
+      (function () {
+        try {
+          var s = localStorage.getItem('cc-theme');
+          var t = s === 'light' || s === 'dark' ? s : 'light';
+          document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

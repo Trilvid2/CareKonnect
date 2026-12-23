@@ -3,9 +3,9 @@ import { useNavigate } from 'react-router-dom';
 import { authDemo, chooseRole, requestCode, verifyCode, type Role } from '../api/auth';
 import { ApiError } from '../api/client';
 import { Button } from '../components/ui/Button';
-import { SelectField, TextField } from '../components/ui/Field.tsx';
+import { SelectField, TextField } from '../components/ui/Field';
 import { Icon } from '../components/ui/Icon';
-import { OtpInput } from '../components/ui/OtpInput';
+import { OtpInput } from '../components/ui/Otpinput';
 import { COUNTRIES, toInternational } from '../lib/phone';
 
 type Step = 0 | 1 | 2;

@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, NavLink, Outlet } from 'react-router-dom';
 import { ButtonAnchor } from '../ui/Button';
 import { Icon } from '../ui/Icon';
-import { ThemeToggle } from './ThemeToggle.tsx';
+import { ThemeToggle } from './ThemeToggle';
 
 const links = [
   { to: '/#how', label: 'How it works' },

@@ -3,7 +3,7 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import App from '../App';
-import { OtpInput } from '../components/ui/OtpInput';
+import { OtpInput } from '../components/ui/Otpinput';
 import { ThemeProvider } from '../theme/ThemeProvider';
 
 const renderAt = (path: string) =>

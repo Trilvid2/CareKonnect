@@ -15,7 +15,7 @@ export function HowItWorks() {
     <section id="how" className="container section stack gap-5">
       <div><Eyebrow>How it works</Eyebrow><h2 className="h2">Three steps, no phone calls</h2></div>
       <div className="grid cols-3">
-        {steps.map(([t, d, l], i) => (
+        {steps.map(([t, d], i) => (
           <article key={t} className="card">
             {/* <Photo label={l} size="800 x 450 px" ratio="16 / 9" /> */}
             <div className="step-num">{i + 1}</div>
